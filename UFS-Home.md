@@ -5,7 +5,7 @@ This is the central repository for software that is part of the Unified Forecast
 UFS **applications** are configurations that support particular forecast requirements. Each application usually combines a numerical model, data assimilation, post-processing, workflow, and other elements. Since these end-to-end applications must be structured in a very specific way for operational forecasts, it may be easier for others to use a simpler configuration - for example, one without a full data assmilation system. Each distinct software element of an application is called a **component**.
 
 # Umbrella Repositories
-Each application can be thought of an umbrella that gathers under it all the components that it needs. The application repositories here are **umbrella repositories** that contains files with lists of links that point to the repositories of their constituent components. An umbrella repository can pull together all the software necessary to run an application although it doesn't contain much source code itself. 
+Each application can be thought of an umbrella that gathers under it all the components that it needs. Application repositories are **umbrella repositories** that contains files with lists of links that point to the repositories of their constituent components. An umbrella repository can pull together all the software necessary to run an application although it doesn't contain much source code itself. 
 
 # Status
 The UFS project is in the process of moving as much UFS code as possible to github to support its co-development by a broad community of collaborators. The table below shows the applications that are included in UFS and the status of each.
