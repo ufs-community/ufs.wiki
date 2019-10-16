@@ -10,8 +10,8 @@ Each application can be thought of an umbrella that gathers under it all the com
 # Code and Documentation
 The UFS project is in the process of moving as much UFS code as possible to GitHub to support co-development by a broad community of collaborators. The table below shows the applications that are included in UFS and the status of each. 
 
-| **Application**              |   **GitHub Repository**               |      **Supported Release**             |
-|------------------------------|---------------------------------------|----------------------------------------|
+| **Application**            |   **GitHub Repository**                 |      **Supported Release**             |
+|----------------------------|-----------------------------------------|----------------------------------------|
 | Medium-Range Weather (Weather) | ufs-weather-app repository / wiki      | Expected early 2020.  |
 | Subseasonal to Seasonal (S2S)  | Not yet available.     | Expected during 2020.                 | 
 | Hurricane                      | Not yet available.     | Expected during 2020.                 |
