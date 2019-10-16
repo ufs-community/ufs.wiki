@@ -7,17 +7,17 @@ UFS **applications** are configurations that support particular forecast require
 # Umbrella Repositories
 Each application can be thought of an umbrella that gathers under it all the components that it needs. Application repositories are **umbrella repositories** that contains files with lists of links that point to the repositories of their constituent components. An umbrella repository can pull together all the software necessary to run an application although it doesn't contain much source code itself. 
 
-# Status Dashboard
-The UFS project is in the process of moving as much UFS code as possible to GitHub to support co-development by a broad community of collaborators. The table below shows the applications that are included in UFS and the status of each.
+# Code and Documentation
+The UFS project is in the process of moving as much UFS code as possible to GitHub to support co-development by a broad community of collaborators. The table below shows the applications that are included in UFS and the status of each. 
 
-| **Application**              |  Status  | **GitHub Repository**       |      **Supported Release**             |
-|------------------------------|----------|-----------------------------|----------------------------------------|
-| Medium-Range Weather (Weather) | In development | ufs-weather-app repository / wiki      | Expected early 2020.  |
-| Subseasonal to Seasonal (S2S)  | In development | Not yet available.     | Expected during 2020.                 | 
-| Hurricane                      | In development | Not yet available.     | Expected during 2020.                 |
-| Short-Range Weather / Convection Allowing | In development | Not yet available. | Expected during 2020.          |
-| Space Weather                  | In development | Not yet available.     | Expected durung 2020.                 |
-| Marine and Cryosphere          | In development | Not yet available.     | Not currently scheduled.              |
-| Coastal                        | In development | Not yet available.     | Not currently scheduled.              |                
-| Air Quality                    | In development | Not yet available.     | Not currently scheduled.              |
+| **Application**              |   **GitHub Repository**               |      **Supported Release**             |
+|------------------------------|---------------------------------------|----------------------------------------|
+| Medium-Range Weather (Weather) | ufs-weather-app repository / wiki      | Expected early 2020.  |
+| Subseasonal to Seasonal (S2S)  | Not yet available.     | Expected during 2020.                 | 
+| Hurricane                      | Not yet available.     | Expected during 2020.                 |
+| Short-Range Weather / Convection Allowing | Not yet available. | Expected during 2020.          |
+| Space Weather                  | Not yet available.     | Expected durung 2020.                 |
+| Marine and Cryosphere          | Not yet available.     | Not currently scheduled.              |
+| Coastal                        | Not yet available.     | Not currently scheduled.              |                
+| Air Quality                    | Not yet available.     | Not currently scheduled.              |
  
