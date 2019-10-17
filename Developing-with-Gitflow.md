@@ -1,16 +1,12 @@
 Many of the components that are used in UFS applications are community-developed software packages that are also used in other modeling systems. The development teams for these components have created their own repositories and policies (for example, [the Modular Ocean Model - MOM6](https://github.com/NOAA-GFDL/MOM6-examples/wiki)). The policies that are outlined here are not intended to replace those of well-established efforts. They apply mainly to the UFS application repositories, which are "umbrella repositories." The umbrella repositories, such as ufs-weather-app, contain files with lists of links to their constituent components rather than source code. The policies also apply to the contents of repositories such as ufs-weather-model, which contain source code that is managed by UFS collaborators.
 
-## GitFlow
+## About Gitflow
 
-Code Management of Repositories under EMC management using GitFlow 
+Gitflow provides code managers with clear protocols for code management, and developers with protocols for how to create branches in different authoritative repositories. Establishing standard procedures for code managers and developers helps to keep development in a complex forecasting system like UFS on track.
 
-Repository code management can get very messy very fast if there are not uniform standards applied across all repositories. Many times, the applications of standards are left to individual code managers, which leads to a plethora of visions and philosophies. With the transition to an open development platform and our movement to coupled modeling, where there are multitudes of authoritative repositories, it is critical that we apply the same standard across all the repositories. This approach serves two purposes - setting strict standards provides code managers with clear instructions on how code management should be done; and it also provides developers with procedures on how to create branches in the different authoritative repositories that they work in. 
+The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen here. Gitflow is a philosophy for managing branches in a development repository, and it has been adopted as the standard for code management all over the world.  
 
-1.0 What is Gitflow ?
-
-The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen here. Gitflow is a philosophy for managing branches in a development repository. It is very clean and straightforward and has been adopted as the standard for code management all over the world. The figure from Vincent’s blog is reproduced below.  
-
-This is not a new idea and many code development communities are well aware of this approach.  While the main idea has been for getting codes released for the public, the same principles apply for getting codes ready for transition to operations.  At its heart the concept of Gitflow is a series of branches with strict functions
+Gitflow organizes development using a series of branches with strict functions:
 
 develop: This is the main development trunk. All code development uses this branch for syncing and coordinating. This is different from the master in very definite ways. Updates to develop can only be done by the code manager after the code has been approved by a team of assigned reviewers 
 
@@ -22,11 +18,9 @@ release: This branch is created once the development reaches a certain stage tha
 
 hotfix: This is a bugfix branch that is only created from the master. This is to address immediate fixes that were overlooked in the testing process (it will happen, rest assured). 
 
- 
 Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
 
-
-2.0 So how does it work ? 
+## Modifying code
 
 In the figure illustrated above we started from a release version 0.1 in the master, from which a develop branch was created. You can alternatively start from a develop branch and then create  a master at the end of the development process. Either way is fine as long as there is a starting point. 
 
