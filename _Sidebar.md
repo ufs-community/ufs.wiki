@@ -8,7 +8,7 @@
 * [[A UFS Example|Developing-with-Gitflow#a-ufs-example]]
 
 **[[Conventions]]**
-* [[Versioning|Policies#versioning]]
+* [[Versioning|Conventions#versioning]]
 
 **[[Platform and Compiler Support]]**
 
