@@ -164,8 +164,6 @@ gitflow
 
 ## Versioning
 
-This document describes conventions for versioning code in UFS application repositories.
-
 The goals of the versioning system are that it is:
 * Simple to implement and understand
 * Well documented
@@ -173,7 +171,6 @@ The goals of the versioning system are that it is:
 
 The proposed UFS versioning system is: vXX.YY.ZZ
 
-Where:
 XX -- Release upgrade
 Is updated every time there is a release of the UFS application
 Requires extensive benchmark testing that documents the skill of the application
