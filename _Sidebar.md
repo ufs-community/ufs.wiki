@@ -1,7 +1,7 @@
 **[[Home]]**
 
-**[[Policies]]**
+**[[UFS Policies]]**
 
-* [[GitFlow|Policies#gitflow]]
-* [[Versioning|Policies#versioning]]
+* [[GitFlow|UFS-Policies#gitflow]]
+* [[Versioning|UFS-Policies#versioning]]
 
