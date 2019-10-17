@@ -1,7 +1,3 @@
-Many of the components that are used in UFS applications are community-developed software packages that are also used in other modeling systems. The development teams for these components have created their own repositories and policies (for example, [the Modular Ocean Model - MOM6](https://github.com/NOAA-GFDL/MOM6-examples/wiki)). The policies that are outlined here are not intended to replace those of well-established efforts. They apply mainly to the UFS application repositories, which are "umbrella repositories." The umbrella repositories, such as ufs-weather-app, contain files with lists of links to their constituent components rather than source code. The policies also apply to the contents of repositories such as ufs-weather-model, which contain source code that is managed by UFS collaborators.
-
-## About Gitflow
-
 Gitflow provides code managers with clear protocols for code management, and developers with protocols for how to create branches in different authoritative repositories. Establishing standard procedures for code managers and developers helps to keep development in a complex forecasting system like UFS on track.
 
 The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen here. Gitflow is a philosophy for managing branches in a development repository, and it has been adopted as the standard for code management all over the world.  
