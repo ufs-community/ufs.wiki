@@ -6,6 +6,5 @@
 
 **[[Policies]]**
 * [[Versioning|UFS-Policies#versioning]]
-
-**[[Platform and Compiler Support]]**
+* [[Platform and Compiler Support]]*
 
