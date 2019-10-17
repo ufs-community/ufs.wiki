@@ -12,7 +12,7 @@ The UFS project is in the process of moving as much UFS code and documentation a
 
 | **Application**            |   **GitHub Repository**                 |      **Supported Release**             |
 |----------------------------|-----------------------------------------|----------------------------------------|
-| Medium-Range Weather (Weather) | ufs-weather-app repo / wiki   | Expected early 2020.                   |
+| Medium-Range Weather (Weather) | [ufs-weather-app repo](https://github.com/ufs-community/ufs-weather-app) / wiki | Expected early 2020.                   |
 | Subseasonal to Seasonal (S2S)  | Expected 2020.                      | Expected 2020.                 | 
 | Hurricane                      | Expected 2020.                      | Expected 2020.                 |
 | Short-Range Weather / Convection Allowing | Expected 2020.           | Expected 2020.                 |
