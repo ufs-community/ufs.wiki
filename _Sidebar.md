@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[About UFS Policies]]**
+
 **[[Developing with Gitflow]]**
 * [[About Gitflow|Developing-with-Gitflow#about-gitflow]]
 * [[How it Works|Developing-with-Gitflow#how-it-works]]
