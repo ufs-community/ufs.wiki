@@ -7,7 +7,8 @@
 * [[Forking vs Branching|Developing-with-Gitflow#forking-vs-branching]]
 * [[A UFS Example|Developing-with-Gitflow#a-ufs-example]]
 
-**[[Policies]]**
+**[[Conventions]]**
 * [[Versioning|Policies#versioning]]
-* [[Platform and Compiler Support]]
+
+**[[Platform and Compiler Support]]**
 
