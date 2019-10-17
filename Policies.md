@@ -1,14 +1,17 @@
-This document describes conventions for versioning UFS applications.
+Many of the components that are used in UFS applications are community-developed software that is also used in other modeling systems. The development teams for these components have created their own repositories and policies (for example, the Modular Ocean Model - [MOM6](https://github.com/NOAA-GFDL/MOM6-examples/wiki)). The policies that are outlined here are not intended to replace those of well-established efforts. They apply mainly to the UFS application repositories, which are "umbrella repositories." The umbrella repositories, such as ufs-weather-app, contain files with lists of links to their constituent components rather than source code. The policies also apply to the contents of repositories such as ufs-weather-model, which contain source code that is managed by UFS collaborators.
+
+## Versioning
+
+This document describes conventions for versioning code in UFS application repositories.
 
 The goals of the versioning system are that it is:
 * Simple to implement and understand
 * Well documented
 * Consistently applied
 
-The need for a versioning system for UFS repositories is even greater since these are umbrella repositories that are connected to multiple component repositories that have their own development timelines. So development is expected to occur at a rapid pace. Note, the versioning system outlined here applies to the umbrella applications. The individual components are expected to follow their own versioning guidelines though they are free to use this one if it is suitable.
+The proposed UFS versioning system is: vXX.YY.ZZ
 
-The proposed UFS versioning system is vXX.YY.ZZ
-
+Where:
 XX -- Release upgrade
 Is updated every time there is a release of the UFS application
 Requires extensive benchmark testing that documents the skill of the application
