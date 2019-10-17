@@ -8,7 +8,7 @@ UFS **applications** are configurations that support particular forecast require
 Each application can be thought of an umbrella that gathers under it all the components that it needs. Application repositories are **umbrella repositories** that contains files with lists of links that point to the repositories of their constituent components. An umbrella repository can pull together all the software necessary to run an application although it doesn't contain much source code itself. 
 
 # Code and Documentation
-The UFS project is in the process of moving as much UFS code as possible to GitHub to support co-development by a broad community of collaborators. The table below shows the applications that are included in UFS and the status of each. 
+The UFS project is in the process of moving as much UFS code and documentation as possible to GitHub to support co-development by a broad community of collaborators. The first column in the table below shows the applications that are included in UFS. The second column shows whether or not code from  
 
 | **Application**            |   **GitHub Repository**                 |      **Supported Release**             |
 |----------------------------|-----------------------------------------|----------------------------------------|
