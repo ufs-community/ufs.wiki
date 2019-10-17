@@ -20,7 +20,7 @@ hotfix: This is a bugfix branch that is only created from the master. This is to
 
 Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
 
-## Modifying code
+## How it Works
 
 In the figure illustrated above we started from a release version 0.1 in the master, from which a develop branch was created. You can alternatively start from a develop branch and then create  a master at the end of the development process. Either way is fine as long as there is a starting point. 
 
@@ -34,13 +34,13 @@ Once the code is released or is in operations or both, there will be instances w
 
 The master and develop are the two main branches for an authoritative repository, and updates to these repositories can only be done by the code manager. The develop is what we have traditionally referred to as the trunk in svn and serves the same purpose. It is the branch from where all development happens and is tracked. The master is the very stable version of develop, it will not have all the latest developments, but the features in master would have been thoroughly tested. From a Unified Forecast System (UFS) perspective, where a particular application is built by connecting to corresponding authoritative repositories, then Public Release (or Operational) versions of these applications will always be connected to some tag on master of respective authoritative repositories. [Note: Since development of different applications of UFS will occur at different cycles it is very feasible that different applications will be connected to different tags]. Separating out the “master trunk” into two branches, develop and master also makes for much easier management as operational/release tags will always come from the master, and new developments will always begin from develop.   
 
-2.1 EMC / NCO Interactions (An operations branch)
+## Operations branch
 
 When it comes to workflows that are transitioned to operations there are two issues - (a) No matter how close development hews to operational paradigm the operational configuration and the development configuration does not always match ; and (b) for support and verification development teams run a workflow that is larger than what is maintained in operations. 
 
 The easiest solution for this is to have an operations branch that prior to being sent to NCO removes all the extraneous pieces that are needed to support development. The operations branch will not be merged with the develop and master branches as they contain the full end to end workflow. The purpose of the operations branch is to maintain an archive of the workflow running in operations. 
 
-2.2 Support branches
+## Support branches
 
 An exception to the gitflow situation is if the master is at a later tag (e.g. v5 release) and a fix is needed to an earlier tag (e.g. v4 release). In an operational system such a scenario happens more often than not. In such a situation, a new branch has to be created and tagged. It cannot be deleted and cannot be merged back to the master as that has already moved on.    
 
@@ -68,11 +68,11 @@ support/[name] for support branches
 
 We recommend that the code managers follow this broad guideline. The specific names for the individual developer branches should make it easy for the code managers to identify the issues the branch is trying to address. 
 
-2.4 Forking vs Branching
+## Forking vs Branching
 
 This recommendation applies only for repositories that will reside on GITHUB, which provides us the option of using forks as well as branches. For those repositories it is recommended that the authoritative repository only include the main branches (develop, master, implementation, support). This repository should only be read/write by the code managers. All other developers should fork from this repository and create feature branches in their own forks. This allows for a clean way to keep track of developments in the authoritative repository and will limit the crowding on that repository. As code development spans a large community this will also make code management a lot easier. While managing “pull” requests (git terminology for requesting merge with the main development trunk) code managers should still create temporary feature branches and ensure rigorous testing protocols are followed before merging into the  develop branch. 
 
-3.0 How will this work with UFS ? 
+## UFS example
 
 The Unified Forecast System (UFS) as envisioned will consist of a series of applications. Each of these applications will be an umbrella repository that will point to multiple authoritative repositories. Figure 3 provides a schematic representation of a UFS application. 
  
