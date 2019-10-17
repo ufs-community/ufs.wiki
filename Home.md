@@ -1,4 +1,4 @@
-# About UFS
+# Welcome to the UFS-Community Wiki!
 This is the central repository for software that is part of the Unified Forecast System (UFS). UFS is a community-based, coupled, comprehensive Earth modeling system. The UFS numerical applications span local to global domains and predictive time scales from sub-hourly analyses to seasonal predictions. UFS is designed to support [the Weather Enterprise](https://www.weather.gov/about/weather-enterprise) and to be the source system for NOAA's operational numerical weather prediction applications. You can read more about the Unified Forecast System on the [UFS Portal](https://ufscommunity.org/).
 
 # Applications and Components
