@@ -5,6 +5,6 @@
 * [[No|Developing-with-Gitflow#No]]
 
 **[[Policies]]**
-* [[Versioning|UFS-Policies#versioning]]
+* [[Versioning|Policies#versioning]]
 * [[Platform and Compiler Support]]
 
