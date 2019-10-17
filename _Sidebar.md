@@ -2,5 +2,5 @@
 
 **[[Policies]]
 
-* [[Versioning]]
+* [[Policies#versioning]]
 
