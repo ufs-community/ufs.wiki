@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**[[Policies]]
+**[[Policies]]**
 
 * [[Versioning|Policies#versioning]]
 
