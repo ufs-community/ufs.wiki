@@ -4,8 +4,8 @@
 
 **Development Processes**
 
-* [[Developing with Gitflow]]**
-* [[Creating a GitHub Account for Development Work]]**
+* [[Developing with Gitflow]]
+* [[Creating a GitHub Account for Development Work]]
 
 **[[Conventions]]**
 
