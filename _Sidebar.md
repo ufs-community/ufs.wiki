@@ -11,5 +11,5 @@
 **[[Conventions]]**
 * [[Versioning|Conventions#versioning]]
 
-**[[Platform and Compiler Support Policy]]**
+**[[Platform and Compiler Support]]**
 
