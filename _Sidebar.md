@@ -2,10 +2,11 @@
 
 **[[About UFS Policies]]**
 
-**Development Processes**
+**[[Creating a GitHub Account for Development Work]]**
+
+**[[Development Processes]]**
 
 * [[Developing with Gitflow]]
-* [[Creating a GitHub Account for Development Work]]
 
 **[[Conventions]]**
 
