@@ -1,6 +1,4 @@
-Gitflow provides code managers with clear protocols for code management, and developers with protocols for how to create branches in different authoritative repositories. Establishing standard procedures for code managers and developers helps to keep development in a complex forecasting system like UFS on track.
-
-The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog can be seen here. Gitflow is a philosophy for managing branches in a development repository, and it has been adopted as the standard for code management all over the world.  
+The development processes for UFS are inspired by a metholodoly called Gitflow. Gitflow provides code managers with clear protocols for code management, and developers with protocols for how to create branches in different authoritative repositories. Establishing standard procedures for code managers and developers helps to keep development in a complex forecasting system like UFS on track. The idea of Gitflow originated from a blog that was written by Vincent Driessen in 2010. The original blog [can be seen here](https://nvie.com/posts/a-successful-git-branching-model/). 
 
 Gitflow organizes development using a series of branches with strict functions:
 
@@ -14,11 +12,9 @@ release: This branch is created once the development reaches a certain stage tha
 
 hotfix: This is a bugfix branch that is only created from the master. This is to address immediate fixes that were overlooked in the testing process (it will happen, rest assured). 
 
-Figure 1: A Git Flow branching Strategy taken from Vincent Driessen’s blog
-
 ## How it Works
 
-In the figure illustrated above we started from a release version 0.1 in the master, from which a develop branch was created. You can alternatively start from a develop branch and then create  a master at the end of the development process. Either way is fine as long as there is a starting point. 
+In the figure illustrated above we start from a release version 0.1 in the master, from which a develop branch was created. You can alternatively start from a develop branch and then create  a master at the end of the development process. Either way is fine as long as there is a starting point. 
 
 Once development starts, you create your feature branches off of develop and that follows the standard development process. Once feature branches are incorporated into develop, they should be deleted. This is very very critical. Feature branches should be just that, addressing a specific development (or fix). If they are not deleted they tend to become permanent branches and it becomes difficult to isolate issues. For example, if developer A is working on multiple capabilities using a single feature branch, and then tries to put them all back into the develop branch, and it breaks code functionality then it becomes very difficult to address which one of the developments was responsible. Having temporary feature branches also ensures that new development starts from the top of the develop branch by forcing developers to create new branches. Monitoring dormant feature branches becomes a large and burdensome task for the code managers so it is imperative that some level of self policing be undertaken. During development process developers should regularly sync their feature branch with the develop branch to ensure that they stay abreast with other developments and avoid nasty surprises during the merge back with the develop branch.
 
