@@ -2,11 +2,13 @@
 
 **[[About UFS Policies]]**
 
-**[[Developing with Gitflow]]**
+**Development Processes**
 
-**[[Creating a GitHub Account for Development Work]]**
+* [[Developing with Gitflow]]**
+* [[Creating a GitHub Account for Development Work]]**
 
 **[[Conventions]]**
+
 * [[Versioning|Conventions#versioning]]
 
 **[[UFS Platform and Compiler Support]]**
