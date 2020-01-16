@@ -9,6 +9,10 @@
 * [[Developing with Gitflow|Development-Processes#Developing-with-Gitflow]]
 
 **[[Conventions]]**
+
+* [[Versioning|Conventions#versioning]]
+
+**[[UFS Platform and Compiler Support]]**
 ---
 **Wiki Links**
 * [[UFS|https://github.com/ufs-community/ufs/wiki]]<br>
@@ -22,7 +26,5 @@ _Models_
 * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
 * [[UFS Hurricane Analysis and Forecast System|https://github.com/ufs-community/ufs-hafs-model/wiki]]
 
-* [[Versioning|Conventions#versioning]]
 
-**[[UFS Platform and Compiler Support]]**
 
