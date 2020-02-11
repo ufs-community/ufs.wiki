@@ -14,7 +14,7 @@
 
 **[[Pre-Configured and Supported Platforms]]**
 
-**[[UFS Platform and Compiler Support]]**
+**[[Regression Test Policy for UFS Platforms and Compilers]]**
 
 ---
 **Wiki Links**
