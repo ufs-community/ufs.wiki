@@ -12,6 +12,8 @@
 
 * [[Versioning|Conventions#versioning]]
 
+**[[Pre-Configured and Supported Platforms]]*
+
 **[[UFS Platform and Compiler Support]]**
 
 ---
