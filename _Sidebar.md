@@ -12,7 +12,7 @@
 
 * [[Versioning|Conventions#versioning]]
 
-**[[Pre-Configured and Supported Platforms]]**
+**[[Supported Platforms and Compilers]]**
 
 **[[Regression Test Policy for UFS Platforms and Compilers]]**
 
