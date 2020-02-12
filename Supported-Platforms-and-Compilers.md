@@ -7,7 +7,7 @@ The platforms and compilers that fall into each category are listed below.
 
 ## Support Level 1: Pre-Configured Platforms
 
-Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled (NCEPLIBS) and third-party (NCEP-external) libraries have been built. 
+Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run.
 
 | System    | System Documentation                                         |
 | --------- | ------------------------------------------------------------ |
@@ -17,7 +17,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 
 ## Support Level 2: Configurable Platforms
 
-Configurable platforms are platforms where all of the required libraries for building available UFS models and applications are expected to install successfully, but are not available in a central place (it may be a user directory). 
+Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place (it may be a user directory). Applications and models are expected to build and run once the required libraries are built or located.
 
 | System    | System Documentation                                         |
 | --------- | ------------------------------------------------------------ |
@@ -27,7 +27,7 @@ In general, the platforms here are macOS and Linux using the open-source GNU com
 
 ## Support Level 3: Limited-Test Platforms
 
-On limited-test platforms, the required libraries build and the model builds, but testing has been done only with a simple case (no workflow).
+On limited-test platforms, the required libraries build and the model builds, but testing has been done only with a simple, model-only case (no workflow).
 
 ## Support Level 4: Build-Only Platforms
 
