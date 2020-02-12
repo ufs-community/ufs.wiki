@@ -1,4 +1,4 @@
-Four levels of support have been defined for UFS applications: pre-configured, supported, model-only, build-only. These levels apply to the following community releases of UFS applications and models:
+Four levels of support have been defined for UFS applications: pre-configured, configurable, limited-test, and build-only. These levels apply to the following community releases of UFS applications and models:
 
 - [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki)
 - [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki)
