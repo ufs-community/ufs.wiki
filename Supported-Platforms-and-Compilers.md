@@ -5,7 +5,7 @@ Four levels of support have been defined for UFS applications: pre-configured, s
 
 The platforms and compilers that fall into each category are listed below.
 
-**Support Level 1: Pre-Configured Platforms:**
+## Support Level 1: Pre-Configured Platforms
 
 Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled (NCEPLIBS) and third-party (NCEP-external) libraries have been built. 
 
@@ -15,7 +15,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Hera      | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
 | WCOSS     | Operational platform with limited access.                    |
 
-**Support Level 2: Configurable Platforms:**
+## Support Level 2: Configurable Platforms
 
 Configurable platforms are platforms where all of the required libraries for building available UFS models and applications are expected to install successfully, but are not available in a central place (it may be a user directory). 
 
@@ -25,10 +25,10 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 In general, the platforms here are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers.
 
-**Support Level 3: Model-Test Platforms:**
+## Support Level 3: Limited-Test Platforms
 
-On model-test platforms, the required libraries build and the model builds, but testing has been done only with a simple case (no workflow).
+On limited-test platforms, the required libraries build and the model builds, but testing has been done only with a simple case (no workflow).
 
-**Support Level 4: Build-Only Platforms
+## Support Level 4: Build-Only Platforms
 
 On build-only platforms, the required libraries and model build, but there has been no further testing.
