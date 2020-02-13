@@ -5,25 +5,26 @@ Four levels of support have been defined for UFS applications: pre-configured, c
 
 The platforms and compilers that fall into each category are listed below. TODO: THIS NEEDS TO BE FILLED IN BETTER BELOW.
 
+NOTE: All testing has been done using Intel 18+ or Gnu 8+ compilers
 ## Support Level 1: Pre-Configured Platforms
 
 Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box.
 
-| System    | System Documentation                                         |
-| --------- | ------------------------------------------------------------ |
-| Cheyenne  | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Hera      | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
-| Jet       | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
-| Gaea      | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| System    | Compilers used |System Documentation                                         |
+| --------- | ---------------|--------------------------------------------- |
+| Cheyenne  | Intel 18, Gnu 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Hera      | Intel 18 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
+| Jet       | Intel 18 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
+| Gaea      | Intel 18 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 
 ## Support Level 2: Configurable Platforms
 
 Configurable platforms are platforms where all of the required libraries for building community releases of UFS models and applications are expected to install successfully, but are not available in a central place (it may be a user directory). Applications and models are expected to build and run once the required libraries are built or located.
 
-| System    | System Documentation                                         |
-| --------- | ------------------------------------------------------------ |
-| Stampede2 | https://www.tacc.utexas.edu/systems/stampede2                |
-| Orion     | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page   |
+| System    | Compilers used | System Documentation                                         |
+| --------- | ---------------|--------------------------------------------- |
+| Stampede2 | Intel 18 | https://www.tacc.utexas.edu/systems/stampede2                |
+| Orion     | Intel 18 | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page   |
 
 
 
