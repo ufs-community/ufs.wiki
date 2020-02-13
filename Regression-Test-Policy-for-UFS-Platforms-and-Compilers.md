@@ -48,4 +48,4 @@ Note: primary point of contact does not mean that the respective team has to sol
 
 # Policy Implementation
 
-It is up to each UFS application code management team to define what platforms should be considered Tiers 1, 2, 3. Please refer to the GitHub wiki for specific applications for more information. For example, for the UFS medium range weather application, visit https://github.com/ufs-community/ufs-weather-app/wiki.
+It is up to each UFS application code management team to define what platforms should be considered Tiers 1, 2, 3. Please refer to the GitHub wiki for specific applications for more information. For example, for the UFS medium range weather application, visit https://github.com/ufs-community/ufs-mrweather-app/wiki.
