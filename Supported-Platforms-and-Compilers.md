@@ -7,13 +7,14 @@ The platforms and compilers that fall into each category are listed below. TODO:
 
 ## Support Level 1: Pre-Configured Platforms
 
-Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run.
+Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box.
 
 | System    | System Documentation                                         |
 | --------- | ------------------------------------------------------------ |
 | Cheyenne  | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera      | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
-| WCOSS     | Operational platform with limited access.                    |
+| Jet       | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
+| Gaea      | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 
 ## Support Level 2: Configurable Platforms
 
@@ -22,12 +23,13 @@ Configurable platforms are platforms where all of the required libraries for bui
 | System    | System Documentation                                         |
 | --------- | ------------------------------------------------------------ |
 | Stampede2 | https://www.tacc.utexas.edu/systems/stampede2                |
+| Orion     | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page   |
 
-In general, the platforms here are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers.
+
 
 ## Support Level 3: Limited-Test Platforms
 
-On limited-test platforms, the required libraries build and the model builds, but testing has been done only with a simple, model-only case (no workflow).
+On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model. Attempt has been made, where possible, to use the application workflow to do the runs. In other cases the model has been run using simple canned data. In general, the platforms here are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers.
 
 ## Support Level 4: Build-Only Platforms
 
