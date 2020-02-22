@@ -3,7 +3,7 @@ Four levels of support have been defined for UFS applications: pre-configured, c
 - [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki)
 - [UFS Weather Model](https://github.com/ufs-community/ufs-weather-model/wiki)
 
-The platforms and compilers that fall into each category are listed below. TODO: THIS NEEDS TO BE FILLED IN BETTER BELOW.
+The platforms and compilers that fall into each category are listed below.
 
 NOTE: All testing has been done using Intel 18+ or Gnu 8+ compilers
 ## Support Level 1: Pre-Configured Platforms
