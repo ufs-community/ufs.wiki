@@ -5,14 +5,14 @@ Four levels of support have been defined for UFS applications: pre-configured, c
 
 The platforms and compilers that fall into each category are listed below.
 
-NOTE: All testing has been done using Intel 18+ or Gnu 8+ compilers
+NOTE: All testing has been done using Intel 18+ or GNU 8+ compilers
 ## Support Level 1: Pre-Configured Platforms
 
 Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box.
 
 | System    | Compilers used |System Documentation                                         |
 | --------- | ---------------|--------------------------------------------- |
-| Cheyenne  | Intel 18, Gnu 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne  | Intel 18, GNU 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera      | Intel 18 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
 | Jet       | Intel 18 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
 | Gaea      | Intel 18 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
