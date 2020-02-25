@@ -12,7 +12,7 @@ NOTE: All testing has been done using Intel 18+ or GNU 8+ compilers.
 Pre-configured platforms are platforms where all of the required libraries for building community releases of UFS models and applications are available in a central place. That means bundled libraries (NCEPLIBS) and third-party libraries (NCEP-external) have both been built. Applications and models are expected to build and run out of the box.
 
 | System    | Compilers used |System Documentation                                         |
-| --------- | ---------------|--------------------------------------------- |
+| --------- | --------------------|--------------------------------------------- |
 | Cheyenne  | Intel 19.05, GNU 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera      | Intel 18 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
 | Jet       | Intel 18 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
