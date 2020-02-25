@@ -13,7 +13,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 
 | System    | Compilers used |System Documentation                                         |
 | --------- | ---------------|--------------------------------------------- |
-| Cheyenne  | Intel 18, GNU 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Cheyenne  | Intel 19.05, GNU 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera      | Intel 18 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
 | Jet       | Intel 18 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
 | Gaea      | Intel 18 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
