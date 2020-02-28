@@ -32,6 +32,14 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model. An attempt has been made, where possible, to use the application workflow to do the runs. In other cases the model has been run using simple canned data. In general, the platforms here are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers.
 
+| System    | Compilers used |
+| --------- | ---------------|
+| Summit | GNU-8.2.0 |
+| MacOS Mojave/Catalina | GNU-9.2.0/Clang 9.0.0/ gfortran 9.2.0 |
+| Redhat/CentOS Linux 8.x.y | GNU-8.3.1 |
+| Redhat/CentOS Linux 7.x.y | GNU-8.2.0 |
+| Ubuntu Linux 18.04 LTS | GNU-8.3.0 |
+
 ## Support Level 4: Build-Only Platforms
 
 On build-only platforms, the required libraries and model build, but there has been no further testing.
