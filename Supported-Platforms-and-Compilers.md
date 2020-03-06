@@ -13,10 +13,10 @@ Pre-configured platforms are platforms where all of the required libraries for b
 
 | System    | Compilers used |System Documentation                                         |
 | --------- | --------------------|--------------------------------------------- |
-| Cheyenne  | Intel 19.0.5, GNU 8 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
-| Hera      | Intel 18 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
-| Jet       | Intel 18 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
-| Gaea      | Intel 18 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Cheyenne  | Intel 19.0.5, GNU 8.3.0 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
+| Hera      | Intel 18.0.5 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
+| Jet       | Intel 18.0.5 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
+| Gaea      | Intel 18.0.3 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 
 ## Support Level 2: Configurable Platforms
 
@@ -24,21 +24,23 @@ Configurable platforms are platforms where all of the required libraries for bui
 
 | System    | Compilers used | System Documentation                                         |
 | --------- | ---------------|--------------------------------------------- |
-| Stampede2 | Intel 18 | https://www.tacc.utexas.edu/systems/stampede2                |
-| Orion     | Intel 18 | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page   |
+| Stampede2 | Intel 18.0.2 | https://www.tacc.utexas.edu/systems/stampede2                |
+| Orion     | Intel 19.1.0 | https://oriondocs.rdhpcs.noaa.gov/wiki/index.php/Main_Page   |
 
 
 ## Support Level 3: Limited-Test Platforms
 
 On limited-test platforms, the required libraries build and the model builds, but only limited testing has been done with running the model. An attempt has been made, where possible, to use the application workflow to do the runs. In other cases the model has been run using simple canned data. In general, the platforms here are macOS and Linux using the open-source GNU compilers (or a combination of the LLVM clang and GNU gfortran compiler for macOS), and the Intel compilers.
 
-| System    | Compilers used |
-| --------- | ---------------|
-| Summit | GNU-8.2.0 |
-| MacOS Mojave/Catalina | GNU-9.2.0/Clang 9.0.0/ gfortran 9.2.0 |
-| Redhat/CentOS Linux 8.x.y | GNU-8.3.1 |
-| Redhat/CentOS Linux 7.x.y | GNU-8.2.0 |
-| Ubuntu Linux 18.04 LTS | GNU-8.3.0 |
+| System    | Compilers used | Status |
+| --------- | ---------------|--------|
+| Summit | GNU-8.2.0 | |
+| MacOS Mojave/Catalina | GNU-9.2.0/Clang 9.0.0/ gfortran 9.2.0 | Workflow runs end-to-end |
+| Redhat/CentOS Linux 8.1 (Ootpa) | GNU-8.3.1 | Workflow runs end-to-end |
+| Redhat/CentOS Linux 7.x.y | GNU-8.2.0 | |
+| Ubuntu Linux 18.04 LTS | GNU-8.3.0 | Workflow runs end-to-end |
+
+For Redhat/CentOS Linux 8.1 (Ootpa) and Ubuntu Linux 18.04 LTS, ready-to-use AMIs (Amazon Media Images) are provided on the [Amazon Web Services cloud for the North Virginia region (us-east-1)](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:visibility=public-images;search=ufs-v1.0.0;sort=desc:name) (called `ufs-v1.0.0-redhat8` and `ufs-v1.0.0-ubuntu18`). These images are pre-configured following the instructions in [NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external) ([Redhat 8.1](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/master/doc/README_redhat_gnu.txt), [Ubuntu 18.04](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/master/doc/README_ubuntu_gnu.txt)) and can be used as-is with the UFS Medium-Range Weather Application or the UFS Weather Model. _Limitations:_ single node use only, i.e. restricted to C96 and possibly C192 grid resolutions, depending on the memory (minimum requirements for instances are 16GB of memory). Launching instances on Amazon Web Services requires an account and incurs charges to the user.
 
 ## Support Level 4: Build-Only Platforms
 
