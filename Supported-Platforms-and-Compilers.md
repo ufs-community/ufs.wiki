@@ -35,7 +35,8 @@ On limited-test platforms, the required libraries build and the model builds, bu
 | System    | Compilers used | Status |
 | --------- | ---------------|--------|
 | Summit | GNU-8.2.0 | |
-| MacOS Mojave/Catalina | GNU-9.2.0/Clang 9.0.0/ gfortran 9.2.0 | Workflow runs end-to-end |
+| MacOS Mojave/Catalina | GNU-9.2.0 | Workflow runs end-to-end |
+| MacOS Mojave/Catalina | LLVM clang-9.0.0 + GNU gfortran 9.2.0 | Workflow runs end-to-end |
 | Redhat/CentOS Linux 8.1 (Ootpa) | GNU-8.3.1 | Workflow runs end-to-end |
 | Redhat/CentOS Linux 7.x.y | GNU-8.2.0 | |
 | Ubuntu Linux 18.04 LTS | GNU-8.3.0 | Workflow runs end-to-end |
