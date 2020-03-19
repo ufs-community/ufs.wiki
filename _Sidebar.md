@@ -2,9 +2,9 @@
 
 **[[Supported Platforms and Compilers]]**
 
-**[[Development Processes]]**
+**Development Processes**
 
-* [[Developing with Gitflow|Development-Processes#Developing-with-Gitflow]]
+* [[Developing with Gitflow]]
 * [[Creating a GitHub Account for Development Work]] 
 
 **Conventions and Policies**
