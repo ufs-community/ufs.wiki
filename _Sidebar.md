@@ -2,12 +2,12 @@
 
 **[[Supported Platforms and Compilers]]**
 
-**Development Processes**
+_Development Processes_
 
 * [[Developing with Gitflow]]
 * [[Creating a GitHub Account for Development Work]] 
 
-**Conventions and Policies**
+_Conventions and Policies_
 
 * [[About UFS Policies]]
 * [[Versioning]]
