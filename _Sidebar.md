@@ -1,20 +1,17 @@
 **[[Home]]**
 
-**[[About UFS Policies]]**
-
-**[[Creating a GitHub Account for Development Work]]**
+**[[Supported Platforms and Compilers]]**
 
 **[[Development Processes]]**
 
 * [[Developing with Gitflow|Development-Processes#Developing-with-Gitflow]]
+* [[Creating a GitHub Account for Development Work]] 
 
-**[[Conventions]]**
+**Conventions and Policies**
 
-* [[Versioning|Conventions#versioning]]
-
-**[[Supported Platforms and Compilers]]**
-
-**[[Regression Test Policy for UFS Platforms and Compilers]]**
+* [[About UFS Policies]]
+* [[Versioning]]
+* [[Regression Test Policy for UFS Platforms and Compilers]]
 
 ---
 **Wiki Links**
