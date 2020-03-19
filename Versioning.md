@@ -1,5 +1,3 @@
-## Versioning
-
 The goals of the versioning system are that it is:
 * Simple to implement and understand
 * Well documented
