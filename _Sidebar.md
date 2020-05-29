@@ -2,10 +2,11 @@
 
 **[[Supported Platforms and Compilers]]**
 
-_Development Processes_
+_Development Roles and Processes_
 
 * [[Developing with Gitflow]]
-* [[Creating a GitHub Account for Development Work]] 
+* [[Creating a GitHub Account for Development Work]]
+* [[An Ideal Code Manager]] 
 
 _Conventions and Policies_
 
