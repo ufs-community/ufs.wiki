@@ -2,11 +2,11 @@ A good code manager  is critical because they can either grease or hinder develo
 
 * He / she is part of the main development team that sets the code management guidelines and as such should have appropriate knowledge of the science within the component.
 * He / She works with the specific community to 
-* * Set guidelines for branching, merges and pulls
-* * Set guidelines for coding practices
-* * Ensures that the rules are followed
-* * Does regular releases for the community at large
-* * Is the liaison with other groups to coordinate development activities
+** Set guidelines for branching, merges and pulls
+** Set guidelines for coding practices
+** Ensures that the rules are followed
+** Does regular releases for the community at large
+** Is the liaison with other groups to coordinate development activities
 * Has to report to the main science group (governance group) having ownership of the authoritative repository (they have the vision and are the appropriate layer that does the tasking).
 * Works with partners to ensure that the modeling system maintains  portability across the accepted main development platforms for the modeling system.
 * It is the responsibility of the governance group to ensure the code manager does code management tasks. 
