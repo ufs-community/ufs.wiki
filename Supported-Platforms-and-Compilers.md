@@ -18,7 +18,7 @@ Pre-configured platforms are platforms where all of the required libraries for b
 | Cheyenne  | Intel 19.0.5, GNU 8.3.0 | https://www2.cisl.ucar.edu/resources/computational-systems/cheyenne |
 | Hera      | Intel 18.0.5 | https://heradocs.rdhpcs.noaa.gov/wiki/index.php              |
 | Jet       | Intel 18.0.5 | https://jetdocs.rdhpcs.noaa.gov/wiki/index.php/Start         |
-| Gaea      | Intel 18.0.3 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
+| Gaea      | Intel 19.0.5 | https://gaeadocs.rdhpcs.noaa.gov/wiki/index.php/Welcome_to_Gaeadocs |
 
 ## Support Level 2: Configurable Platforms
 
@@ -37,13 +37,14 @@ On limited-test platforms, the required libraries build and the model builds, bu
 | System    | Compilers used | Status |
 | --------- | ---------------|--------|
 | Summit | GNU-8.2.0 | |
-| MacOS Mojave/Catalina | GNU-9.2.0 | Workflow runs end-to-end |
-| MacOS Mojave/Catalina | LLVM clang-9.0.0 + GNU gfortran 9.2.0 | Workflow runs end-to-end |
-| Redhat/CentOS Linux 8.1 (Ootpa) | GNU-8.3.1 | Workflow runs end-to-end |
-| Redhat/CentOS Linux 7.x.y | GNU-8.2.0 | |
+| MacOS Mojave | GNU-9.2.0 | Workflow runs end-to-end |
+| MacOS Mojave | LLVM clang-9.0.0 + GNU gfortran 9.2.0 | Workflow runs end-to-end |
+| MacOS Catalina | GNU-10.2.0 | Workflow runs end-to-end |
+| MacOS Catalina | LLVM clang-10.0.0 + GNU gfortran 10.2.0 | Workflow runs end-to-end |
+| Redhat/CentOS Linux 8.1 (Ootpa) | GNU-9.2.1 | Workflow runs end-to-end |
 | Ubuntu Linux 18.04 LTS | GNU-8.3.0 | Workflow runs end-to-end |
 
-For Redhat/CentOS Linux 8.1 (Ootpa) and Ubuntu Linux 18.04 LTS, ready-to-use AMIs (Amazon Media Images) are provided on the [Amazon Web Services cloud for the North Virginia region (us-east-1)](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:visibility=public-images;search=ufs-v1.0.0;sort=desc:name) (called `ufs-v1.0.0-redhat8` and `ufs-v1.0.0-ubuntu18`). These images are pre-configured following the instructions in [NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external) ([Redhat 8.1](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/master/doc/README_redhat_gnu.txt), [Ubuntu 18.04](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/master/doc/README_ubuntu_gnu.txt)) and can be used as-is with the UFS Medium-Range Weather Application or the UFS Weather Model. _Limitations:_ single node use only, up to 24 VCPUs (i.e. restricted to C96 and possibly C192 grid resolutions, depending on the memory; minimum requirements for instances are 16GB of memory for C96, 64GB of memory for C192). Launching instances on Amazon Web Services requires an account and incurs charges to the user.
+For Redhat/CentOS Linux 8.1 (Ootpa) and Ubuntu Linux 18.04 LTS, ready-to-use AMIs (Amazon Media Images) are provided on the [Amazon Web Services cloud for the North Virginia region (us-east-1)](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:visibility=public-images;search=ufs-mrw-v1.1.0;sort=desc:name) (called `ufs-mrw-v1.1.0-redhat-8` and `ufs-mrw-v1.1.0-ubuntu-18`). These images are pre-configured following the instructions in [NCEPLIBS-external](https://github.com/NOAA-EMC/NCEPLIBS-external) ([Redhat 8.1](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v1.1.0/doc/README_redhat_gnu.txt), [Ubuntu 18.04](https://github.com/NOAA-EMC/NCEPLIBS-external/blob/ufs-v1.1.0/doc/README_ubuntu_gnu.txt)) and can be used as-is with the UFS Medium-Range Weather Application or the UFS Weather Model. _Limitations:_ single node use only, up to 24 VCPUs (i.e. restricted to C96 and possibly C192 grid resolutions, depending on the memory; minimum requirements for instances are 16GB of memory for C96, 64GB of memory for C192). Launching instances on Amazon Web Services requires an account and incurs charges to the user.
 
 ## Support Level 4: Build-Only Platforms
 
