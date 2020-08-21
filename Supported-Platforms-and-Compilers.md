@@ -1,4 +1,4 @@
-### This page refers to the UFS Medium-Range Weather Application v1.1 from August/September 2020. For release v1.0 from March 2020, please see [here](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers-for-UFS-Medium-Range-Weather-App-release-v1.0).
+### This page refers to the UFS Medium-Range Weather Application v1.1 from September 2020. For release v1.0 from March 2020, please see [here](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers-for-UFS-Medium-Range-Weather-App-release-v1.0).
 
 Four levels of support have been defined for UFS applications: pre-configured, configurable, limited-test, and build-only. These levels apply to the following community releases of UFS applications and models:
 
