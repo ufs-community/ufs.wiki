@@ -36,11 +36,10 @@ On limited-test platforms, the required libraries build and the model builds, bu
 
 | System    | Compilers used | Status |
 | --------- | ---------------|--------|
-| Summit | GNU-8.2.0 | |
 | MacOS Mojave | GNU-9.2.0 | App workflow runs end-to-end |
 | MacOS Mojave | LLVM clang-9.0.0 + GNU gfortran 9.2.0 | App workflow runs end-to-end |
-| MacOS Catalina | GNU-10.2.0 | App workflow runs end-to-end |
-| MacOS Catalina | LLVM clang-10.0.0 + GNU gfortran 10.2.0 | App workflow runs end-to-end |
+| MacOS Catalina | GNU-9.3.0 | App workflow runs end-to-end |
+| MacOS Catalina | LLVM clang-9.0.1 + GNU gfortran 9.3.0 | App workflow runs end-to-end |
 | Redhat/CentOS Linux 8.1 (Ootpa) | GNU-9.2.1 | App workflow runs end-to-end |
 | Ubuntu Linux 18.04 LTS | GNU-8.3.0 | App workflow runs end-to-end |
 
