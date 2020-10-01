@@ -7,7 +7,7 @@ Four levels of support have been defined for UFS applications: pre-configured, c
 
 The platforms and compilers that fall into each category are listed below.
 
-NOTE: All testing has been done using Intel 18+ or GNU 8+ compilers.
+NOTE: All testing has been done using Intel 18-19 or GNU 8-9 compilers.
 
 ## Support Level 1: Pre-Configured Platforms
 
