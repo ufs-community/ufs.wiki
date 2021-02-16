@@ -14,7 +14,6 @@ _Conventions and Policies_
 * [[Versioning]]
 * [[Regression Test Policy for UFS Platforms and Compilers]]
 * [[UFS Supported Platforms and Compilers]]
-* https://github.com/ufs-community/ufs/wiki/UFS-Supported-Platforms-and-Compilers
 
 ---
 **Wiki Links**
