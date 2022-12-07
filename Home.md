@@ -15,7 +15,7 @@ The UFS project is in the process of moving as much UFS code and documentation a
 | Medium-Range Weather (MR Weather) | [ufs-mrweather-app](https://github.com/ufs-community/ufs-mrweather-app) | v1.1.0, 10/6/2020            |
 | Subseasonal to Seasonal (S2S)  | [ufs-s2s-app](https://github.com/ufs-community/ufs-s2s-app/wiki)                      | Expected 2020.                 | 
 | Hurricane                      | Expected 2020.                      | Expected 2020.                 |
-| Short-Range Weather / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v1.0.0 3/4/2021     |
+| Short-Range Weather / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v2.1.0 11/17/2022     |
 | Space Weather                  | Expected 2020.                      | Expected 2020.                 |
 | Marine and Cryosphere          | Not yet available.     | Not scheduled.                 |
 | Coastal                        | Not yet available.     | Not scheduled.                 |                
