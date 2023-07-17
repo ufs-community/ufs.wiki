@@ -16,7 +16,6 @@ _Conventions and Policies_
 
 ---
 **Wiki Links**
-* [[UFS|https://github.com/ufs-community/ufs/wiki]]
 
 _Applications (include workflow)_
 * [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
