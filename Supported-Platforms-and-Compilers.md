@@ -11,4 +11,6 @@ Four levels of support have been defined for UFS applications: pre-configured, c
 Each UFS Application has its own list of Pre-Configured, Configured, Configurable, and Build-Only platforms.
 * [UFS MRW App Supported Platforms and Compilers](https://github.com/ufs-community/ufs-mrweather-app/wiki/Supported-Platforms-and-Compilers-for-UFS-Medium-Range-Weather-App-release-v1.1)
 * [UFS SRW App Supported Platforms and Compilers](https://github.com/ufs-community/ufs-srweather-app/wiki/Supported-Platforms-and-Compilers)
+* [UFS WM Supported Platforms and Compilers for RT Testing](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
+* [UFS Land DA System Supported Platforms and Compilers](https://land-da-workflow.readthedocs.io/en/latest/TechnicalOverview.html#supported-systems-for-running-land-da)
 
