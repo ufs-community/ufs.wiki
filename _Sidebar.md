@@ -12,8 +12,7 @@ _Conventions and Policies_
 
 * [[About UFS Policies]]
 * [[Versioning]]
-* [[Regression Test Policy for UFS Platforms and Compilers]]
-* [[UFS Supported Platforms and Compilers]]
+* [[UFS Weather Model Regression Test Policy|https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers]]
 
 ---
 **Wiki Links**
