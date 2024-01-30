@@ -10,12 +10,13 @@ Each application can be thought of an umbrella that gathers under it all the com
 ## Application Code and Documentation
 The UFS project is in the process of moving as much UFS code and documentation as possible to GitHub to support co-development by a broad community of collaborators. The first column in the table below shows the applications that are included in UFS. The second column shows which applications currently have code in GitHub repositories. The third column indicates which applications have supported releases - including documentation, examples, and user support. 
 
-| **Application**          |   **GitHub Repo**                   |      **Latest Release**             |
+| **Application**          |   **GitHub Repo**                   |      **Latest Public Release**             |
 |--------------------------|-------------------------------------|----------------------------------------|
 | Medium-Range Weather (MR Weather) | [ufs-mrweather-app](https://github.com/ufs-community/ufs-mrweather-app) | v1.1.0, 10/6/2020            |
 | Subseasonal to Seasonal (S2S)  | [ufs-s2s-app](https://github.com/ufs-community/ufs-s2s-app/wiki)                      | Not scheduled.                 | 
-| Hurricane                      | [HAFS](https://github.com/HAFS-community/HAFS)                      | Expected 2023.                 |
-| Short-Range Weather / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v2.1.0 11/17/2022     |
+| Hurricane                      | [HAFS](https://github.com/HAFS-community/HAFS)                      | Not scheduled.                 |
+| Short-Range Weather / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v2.2.0 10/31/2023     |
+| Land Data Assimilation (DA) System | [land-DA_workflow](https://github.com/ufs-community/land-DA_workflow) | v1.2.0 12/11/2023 |
 | Space Weather                  | Not yet available.     | Not scheduled.                 |
 | Marine and Cryosphere          | Not yet available.     | Not scheduled.                 |
 | Coastal                        | Not yet available.     | Not scheduled.                 |                
