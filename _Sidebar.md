@@ -5,7 +5,7 @@
 _Development Roles and Processes_
 
 * [[UFS Development: Branching and Contributions]]
-* [[Creating a GitHub Account for Development Work]]
+* [[Getting Started with GitHub]]
 * [[An Ideal Code Manager]] 
 
 _Conventions and Policies_
