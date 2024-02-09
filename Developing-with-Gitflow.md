@@ -2,12 +2,14 @@
 
 The UFS development process is inspired by the [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) branching strategy, which provides clear protocols for code management and development work that keep development on track, particularly in a complex forecasting system like the UFS. Within an authoritative repository, Gitflow organizes development using a series of branches with strict functions:
 
-- `develop`: This is the main development trunk. All code development uses this branch for syncing and coordination. Updates to the `develop` branch can only be performed by a code manager after the code has been approved by a team of reviewers. 
-- `master`/`main`: This branch represents the mature part of the development. It will be either released to the public or put into operations. It is updated less frequently than the `develop` branch and follows a strict testing protocol before it is updated. Updates to `master` can only be done by the code manager after all tests have been completed and reviewed by assigned reviewers.
-- `release`: This branch is created once the development code is ready to be "frozen" for a) release to the community or b) transition to operations. Exhaustive testing is performed on the release branch, and bugs found are corrected and applied to this branch. Release branches are regularly merged back to `develop` to ensure that bug fixes get back to the main development trunk. 
-- `feature` branches: These are the branches where developers work. They are created off of the `develop` branch to explore new ideas. 
+- `develop`: This is the main development branch. All code development uses this branch for syncing and coordination. 
+- `master`/`main`: This branch represents the mature part of the code development. It will be either released to the public or put into operations. It is updated less frequently than the `develop` branch and follows a strict testing protocol before it is updated. 
+- `release`: A release branch is created once `develop` branch code is ready to be "frozen" for a) release to the community or b) transition to operations. Exhaustive testing is performed on the release branch to discover and correct any bugs. Relevant changes are merged back to `develop` to ensure that bug fixes get back to the main development trunk. 
+- `feature` branches: Branches where developers work on new functionality and code enhancements. They are created off of the `develop` branch. 
 - `bugfix` branches: These branches exist to address a problem, or "bug", in the `develop` branch code functionality. They are fixes to existing functionality rather than new features and will be merged into `develop` when finished and tested.  
 - `hotfix` branches: These are bugfix branches to address immediate fixes to released code. These are temporary branches that are created to address a specific issue and should be deleted after the code is merged back to `develop`/`master`/`release` branches and tested. 
+
+Generally, proposed changes to any branch are reviewed by code managers and merged after an appropriate number of reviewers have provided a favorable review and all required tests have passed. 
 
 ## Contributions to Development
 
