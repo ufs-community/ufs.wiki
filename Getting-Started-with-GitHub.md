@@ -1,0 +1,7 @@
+UFS developers will need a free GitHub account to contribute to UFS repositories. To get started, navigate to www.github.com and click on "Sign Up" in the top right hand corner. Follow the prompts to create an account. Community members can refer to [this guide](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf) if they run into problems. We recommend that NOAA developers use their NOAA email and _FirstLast-NOAA_ as their username, but this is not required.
+
+After creating an account, it is recommended that users and developers complete the following steps:
+
+- [Set up two-factor authentication](https://help.github.com/en/articles/securing-your-account-with-two-factor-authentication-2fa) under [_Settings -> Password and authentication_](https://github.com/settings/security) in their GitHub account. 
+
+- Configure GitHub to connect via SSH: GitHub has a [comprehensive guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) to this process. Users who already have an SSH key can [add an SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to their GitHub account under [_Settings -> SSH and GPG keys_](https://github.com/settings/keys). 
