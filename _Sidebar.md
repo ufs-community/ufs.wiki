@@ -28,7 +28,7 @@ _Models_
 * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
 
 _Utilities_
-* [[spack-stack|https://github.com/JCSDA/spack-stack/wiki]] - builds UFS dependencies as a bundle
+* [[spack-stack|https://github.com/JCSDA/spack-stack/wiki]] - builds bundled UFS dependencies
 * [[UFS_UTILS|https://github.com/ufs-community/UFS_UTILS/wiki]] - UFS pre-processing utilities
 * [[UPP|https://github.com/NOAA-EMC/UPP/wiki]] - UFS post-processing utilities
 
