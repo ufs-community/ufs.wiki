@@ -6,7 +6,7 @@ _Development Roles and Processes_
 
 * [[UFS Development: Branching and Contributions]]
 * [[Getting Started with GitHub]]
-* [[An Ideal Code Manager]] 
+* [[The Ideal Code Manager]] 
 
 _Conventions and Policies_
 
