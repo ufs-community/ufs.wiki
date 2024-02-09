@@ -15,10 +15,10 @@ The UFS project is in the process of moving as much UFS code and documentation a
 | Short-Range Weather (SRW) / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v2.2.0 10/31/2023     |
 | Land Data Assimilation (DA) System | [land-DA_workflow](https://github.com/ufs-community/land-DA_workflow) | v1.2.0 12/11/2023 |
 | Hurricane                      | [HAFS](https://github.com/HAFS-community/HAFS)                      | Not scheduled.                 |
-| Air Quality                    | [AQM](https://github.com/NOAA-EMC/AQM)     | Not scheduled.                 |
+| Air Quality                    | [AQM](https://github.com/NOAA-EMC/AQM) | Not scheduled.                 |
 | Medium-Range Weather (MRW)     | [ufs-mrweather-app](https://github.com/ufs-community/ufs-mrweather-app) | v1.1.0, 10/6/2020            |
-| Subseasonal to Seasonal (S2S)  | [ufs-s2s-app](https://github.com/ufs-community/ufs-s2s-app/wiki)                      | Not scheduled.               | 
-| Coastal                        | Not yet available.     | Not scheduled.                 |                
+| Subseasonal to Seasonal (S2S)  | [ufs-s2s-model](https://github.com/ufs-community/ufs-s2s-model)  | Not scheduled.               | 
+| Coastal                        | [CoastalApp](https://github.com/noaa-ocs-modeling/CoastalApp)     | Not scheduled.                 |                
 | Space Weather                  | Not yet available.     | Not scheduled.                 |
 | Marine and Cryosphere          | Not yet available.     | Not scheduled.                 |
 
