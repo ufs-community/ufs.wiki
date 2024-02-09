@@ -18,8 +18,9 @@ _Conventions and Policies_
 **Wiki Links**
 
 _Applications (include workflow)_
-* [[UFS Medium Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
-* [[UFS Short Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
+* [[UFS Short-Range Weather Application|https://github.com/ufs-community/ufs-srweather-app/wiki]]
+* [[UFS Land Data Assimilation System|https://github.com/ufs-community/land-DA_workflow/wiki]]
+* [[UFS Medium-Range Weather Application|https://github.com/ufs-community/ufs-mrweather-app/wiki]]
 
 _Models_
 * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
@@ -27,8 +28,9 @@ _Models_
 * [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
 
 _Utilities_
-* [[NCEPLIBS|https://github.com/NOAA-EMC/NCEPLIBS/wiki]] - builds bundled library dependencies
-* [[NCEPLIBS-external|https://github.com/NOAA-EMC/NCEPLIBS-external/wiki]] - builds external library dependencies
+* [[spack-stack|https://github.com/JCSDA/spack-stack/wiki]] - builds UFS dependencies as a bundle
+* [[UFS_UTILS|https://github.com/ufs-community/UFS_UTILS/wiki]] - UFS pre-processing utilities
+* [[UPP|https://github.com/NOAA-EMC/UPP/wiki]] - UFS post-processing utilities
 
 
 
