@@ -11,7 +11,7 @@ _**The CM:**_
   * Be the liaison with other groups to coordinate development activities
 * Reports to the main science group (governance group) that owns the authoritative repository; the governance group sets the vision and assigns roles/tasks. 
 * Works with partners to ensure that the modeling system maintains portability across the accepted main development platforms for the modeling system.
-* Works with developers and the governance group to evolve a regression testing framework to guarantee portability and robustness of the code.
+* Works with developers and the governance group to evolve a testing framework to guarantee portability and robustness of the code.
 * Justifies decisions clearly so they can stand up to scrutiny. The CM should be organized and maintain a well-documented repository (e.g., via wiki pages with instructions for developers and users, a User Guide, enforcement of documentation standards).
 * Has the authority (delegated and backed by the governance group) to enforce uniform standards across the repository.
 * Must be seen as an unbiased entity by the community.
