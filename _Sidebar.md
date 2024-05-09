@@ -25,7 +25,7 @@ _Applications (include workflow)_
 _Models_
 * [[UFS Weather Model|https://github.com/ufs-community/ufs-weather-model/wiki]]
 * [[UFS Subseasonal to Seasonal Model|https://github.com/ufs-community/ufs-s2s-model/wiki]]
-* [[UFS Hurricane Analysis and Forecast System Model|https://github.com/ufs-community/ufs-hafs-model/wiki]]
+* [[UFS Hurricane Analysis and Forecast System Model|https://github.com/hafs-community/HAFS/wiki]]
 
 _Utilities_
 * [[spack-stack|https://github.com/JCSDA/spack-stack/wiki]] - builds bundled UFS dependencies
