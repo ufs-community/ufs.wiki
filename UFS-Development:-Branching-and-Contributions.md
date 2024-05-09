@@ -4,7 +4,7 @@ The UFS development process is inspired by the [Gitflow](https://nvie.com/posts/
 
 - `develop`: This is the main development branch. All code development uses this branch for syncing and coordination. 
 - `master`/`main`: This branch represents the mature part of the code development. It will be either released to the public or put into operations. It is updated less frequently than the `develop` branch and follows a strict testing protocol before it is updated. 
-- `release`: A release branch is created once `develop` branch code is ready to be "frozen" for a) release to the community or b) transition to operations. Exhaustive testing is performed on the release branch to discover and correct any bugs. Relevant changes are merged back to `develop` to ensure that bug fixes get back to the main development trunk. 
+- `release`: A release branch is created once `develop` branch code is ready to be "frozen" for (a) release to the community or (b) transition to operations. Exhaustive testing is performed on the release branch to discover and correct any bugs. Relevant changes are merged back to `develop` to ensure that bug fixes get back to the main development trunk. 
 - `feature`: Branches where developers work on new functionality and code enhancements (created off of the `develop` branch). 
 - `bugfix`: Branches that address a problem, or "bug", in the `develop` branch code. They are fixes to existing functionality rather than new features and are merged into `develop` once finished and tested.  
 - `hotfix`: Bugfix branches that provide immediate fixes to _released_ code. These branches should be deleted after the code in them is tested and merged back to `develop`/`master`/`release` branches. 
@@ -29,5 +29,5 @@ For future contributions, developers may delete and then recreate their fork or 
 
 Note that these are general guidelines for UFS code management. The code management principles for specific repositories are set by the code managers for those repositories, and developers should refer directly to them.  
 
-_Thank you to the [UW](https://github.com/ufs-community/uwtools) Development Team for their summary of the Fork and Pull Request model._
+_Thank you to the [Unified Workflow (UW)](https://github.com/ufs-community/uwtools) Development Team for their summary of the Fork and Pull Request model._
 
