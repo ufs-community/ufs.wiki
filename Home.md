@@ -13,7 +13,7 @@ The UFS project is in the process of moving as much UFS code and documentation a
 | **Application**          |   **GitHub Repo**                   |      **Latest Public Release**             |
 |--------------------------|-------------------------------------|----------------------------------------|
 | Short-Range Weather (SRW) / Convection Allowing | [ufs-srweather-app](https://github.com/ufs-community/ufs-srweather-app)  | v2.2.0 10/31/2023     |
-| Land Data Assimilation (DA) System | [land-DA_workflow](https://github.com/ufs-community/land-DA_workflow) | v1.2.0 12/11/2023 |
+| Land Data Assimilation (DA) System | [land-DA_workflow](https://github.com/ufs-community/land-DA_workflow) | v2.0.0 10/30/2024 |
 | Hurricane                      | [HAFS](https://github.com/HAFS-community/HAFS)                      | Not scheduled.                 |
 | Air Quality                    | [AQM](https://github.com/NOAA-EMC/AQM) | Not scheduled.                 |
 | Medium-Range Weather (MRW)*    | [ufs-mrweather-app](https://github.com/ufs-community/ufs-mrweather-app)* | v1.1.0, 10/6/2020            |
@@ -22,4 +22,4 @@ The UFS project is in the process of moving as much UFS code and documentation a
 | Space Weather                  | Not yet available.     | Not scheduled.                 |
 | Marine and Cryosphere          | Not yet available.     | Not scheduled.                 |
 
-\* MRW development continues primarily in the [global-workflow](https://github.com/NOAA-EMC/global-workflow) repository.
+\* MRW development continues primarily in the [global-workflow](https://github.com/NOAA-EMC/global-workflow) repository. Currently, no global-workflow release is scheduled. 
