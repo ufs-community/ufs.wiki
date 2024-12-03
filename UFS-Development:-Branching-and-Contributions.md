@@ -2,7 +2,7 @@
 
 The UFS development process is inspired by the [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) branching strategy, which provides clear protocols for code management and development work that keep development on track, particularly in a complex forecasting system like the UFS. Within an authoritative repository, Gitflow organizes development using a series of branches with strict functions:
 
-- `develop`: This is the main development branch. All code development uses this branch for syncing and coordination. 
+- `develop`: This is the main development branch. All code development uses this branch for sync'ing and coordination. 
 - `master`/`main`: This branch represents the mature part of the code development. It will be either released to the public or put into operations. It is updated less frequently than the `develop` branch and follows a strict testing protocol before it is updated. 
 - `release`: A release branch is created once `develop` branch code is ready to be "frozen" for (a) release to the community or (b) transition to operations. Exhaustive testing is performed on the release branch to discover and correct any bugs. Relevant changes are merged back to `develop` to ensure that bug fixes get back to the main development trunk. 
 - `feature`: Branches where developers work on new functionality and code enhancements (created off of the `develop` branch). 
@@ -17,7 +17,7 @@ Contributions to UFS repositories are made via a [Fork](https://docs.github.com/
 
 - [Fork](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project#forking-a-repository) the desired repository into your personal GitHub account.
 
-- [Clone](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) your fork onto your development system.
+- [Clone](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project#cloning-a-fork-to-your-computer) your fork onto your development system.
 
 - [Create a branch](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project#creating-a-branch-to-work-on) in your clone for your changes. Typically, this will be a `feature`, `bugfix`, or `text` (documentation-only) branch. 
 
